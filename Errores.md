@@ -8,11 +8,11 @@ En este caso se intento usar un convertidor individual para cada base, pero pron
 
 
 **`Errores de strings e ints`**
-En la traducción de los números se usaba un algoritmo sencillo que cambiaba cada posición de la matriz, este operaba con str e int, en algunos casos se tuvo que cambiar debido a que el resultado no se obtenía bien por lo que se realizaban sumas de strings afectando los resultados. Este conflicto se presento principalmente para la base octal.
+En la traducción de los números se usaba un algoritmo sencillo que cambiaba cada posición de la matriz, este operaba con `str e int`, en algunos casos se tuvo que cambiar debido a que el resultado no se obtenía bien por lo que se realizaban sumas de strings afectando los resultados. Este conflicto se presento principalmente para la base octal.
 
 
 **`Error con el uso del teclado`**
-A la hora de finalizar el proyecto surgió una problemática con el teclado ya que luego de tocar la pantalla o cualquier otra tecla los movimientos y direcciones se volvían inutilizables, luego de investigar el error se determino que era a causa de que la ventana de tkinter tenia el atributo .withdraw que es para que no se muestre. Acción que debía realizar para que el uso de las teclas sea continuo y no sea afectado por otras acciones en la consola. Para arreglarlo se le coloco una geometría y como aspecto adicional se usaron botones y labels con las instrucciones del teclado.
+A la hora de finalizar el proyecto surgió una problemática con el teclado ya que luego de tocar la pantalla o cualquier otra tecla los movimientos y direcciones se volvían inutilizables, luego de investigar el error se determino que era a causa de que la ventana de` tkinter` tenia el atributo `.withdraw` que es para que no se muestre. Acción que debía realizar para que el uso de las teclas sea continuo y no sea afectado por otras acciones en la consola. Para arreglarlo se le coloco una geometría y como aspecto adicional se usaron botones y labels con las instrucciones del teclado.
 
 
 
